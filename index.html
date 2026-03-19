@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Адаптация первокурсника — карточки</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand__text">
+          <div class="brand__title">Адаптационный челлендж</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="stats">
+          <div class="stats__row">
+            <span class="stats__label">Прогресс</span>
+            <span id="progressText" class="stats__value">0/19</span>
+          </div>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="19" aria-valuenow="0">
+            <div id="progressBar" class="bar__fill"></div>
+          </div>
+        </div>
+
+        <button id="resetBtn" class="btn btn--ghost" type="button">Сбросить</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="board">
+
+        <div id="cardsGrid" class="grid" aria-label="Карточки дней"></div>
+
+        <div id="toast" class="toast" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script defer src="./app.js"></script>
+  </body>
+</html>
+
